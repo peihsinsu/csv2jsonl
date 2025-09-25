@@ -1,0 +1,4 @@
+name;age;salary;active
+Alice;28;50000.50;true
+Bob;32;75000;false
+Carol;26;45000.75;yes
